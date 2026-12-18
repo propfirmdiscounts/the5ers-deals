@@ -2,6 +2,10 @@
 
 As of December 2026, the verified The5ers discount code is NKY03MTJGM — 5% OFF, which can be applied on the checkout page anytime. The newest is "New Year Offer: $2.5K High Stakes Account for $12".
 
+> The5ers profile brings company information, contact details and trader reviews together with regular challenge fees across Forex/CFD and futures, listed by account type and size. Growth, High Stakes and Bootcamp evaluations sit beside Futures Daytrade and Futures Swing routes, and each plan sets out profit target, drawdown, leverage, profit split and payout timing, giving traders a clear basis for comparing how the routes scale. Check the separate The5ers deals page for whether anything is currently tracked.
+>
+> — The5ers, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/the5ers.com)
+
 - Code: NKY03MTJGM
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
