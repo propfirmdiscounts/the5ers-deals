@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13959,
+    "title": "Christmas Sale: $50K Winter Plan 20% Off",
+    "offer_type": "coupon",
+    "discount_value": "20%",
+    "scope": [
+      "$50K Winter Plan, Christmas Sale, Reward Bundle"
+    ],
+    "date_published": "2026-12-20",
+    "date_exp": "Limited time",
+    "event": "Christmas",
+    "last_verified": "2026-12-20",
+    "post_url": "https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/",
+    "prop_firm": "The5ers",
+    "prop_firm_slug": "the5ers",
+    "standing_code": "NKY03MTJGM",
+    "standing_discount": "5%",
+    "activation_link": "https://propfirmdiscount.com/go/the5ers",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/the5ers/"
+  },
+  {
     "deal_id": 10435,
     "title": "New Year Offer: $2.5K High Stakes Account for $12",
     "offer_type": "deal",

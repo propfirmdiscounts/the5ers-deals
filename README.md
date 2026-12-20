@@ -1,6 +1,6 @@
 # The5ers Discount Code, Deals History & Dataset
 
-As of December 2026, the verified The5ers discount code is NKY03MTJGM — 5% OFF, which can be applied on the checkout page anytime. The newest is "New Year Offer: $2.5K High Stakes Account for $12".
+As of December 2026, the verified The5ers discount code is NKY03MTJGM — 5% OFF, which can be applied on the checkout page anytime. The newest is "Christmas Sale: $50K Winter Plan 20% Off".
 
 > The5ers profile brings company information, contact details and trader reviews together with regular challenge fees across Forex/CFD and futures, listed by account type and size. Growth, High Stakes and Bootcamp evaluations sit beside Futures Daytrade and Futures Swing routes, and each plan sets out profit target, drawdown, leverage, profit split and payout timing, giving traders a clear basis for comparing how the routes scale. Check the separate The5ers deals page for whether anything is currently tracked.
 >
@@ -9,7 +9,7 @@ As of December 2026, the verified The5ers discount code is NKY03MTJGM — 5% OFF
 - Code: NKY03MTJGM
 - Discount: 5% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2025-12-22
+- Last deal published: 2026-12-20
 - Trustpilot: [4.7/5 (47798 reviews)](https://www.trustpilot.com/review/the5ers.com)
 - GitHub repository: [The5ers Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/the5ers-deals)
 - Activate: [Activate The5ers Discount Code](https://propfirmdiscount.com/go/the5ers)
@@ -17,15 +17,15 @@ As of December 2026, the verified The5ers discount code is NKY03MTJGM — 5% OFF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [The5ers API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest The5ers deal: New Year Offer: $2.5K High Stakes Account for $12
+## Latest The5ers deal: Christmas Sale: $50K Winter Plan 20% Off
 
-- Published: 2025-12-22
-- Offer ends: Ended
-- Offer: Only $12
-- Event: New Year's Eve
-- Scope: $2.5K High Stakes Account
+- Published: 2026-12-20
+- Offer ends: Limited time
+- Offer: 20% off
+- Event: Christmas
+- Scope: $50K Winter Plan, Christmas Sale, Reward Bundle
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [The5ers Deal Page](https://propfirmdiscount.com/deals/the5ers/the5ers-new-year-high-stakes-deal/)
+- Deal page: [The5ers Deal Page](https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/)
 
 ## The5ers Discount Code & Deals History FAQ
 
@@ -39,13 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current The5ers deal?**
 
-**New Year Offer: $2.5K High Stakes Account for $12** — published 2025-12-22. Offer ends: Ended. The offer is Only $12.
+**Christmas Sale: $50K Winter Plan 20% Off** — published 2026-12-20. Offer ends: Limited time. The offer is 20% off.
 
 ---
 
 ## The5ers Deals History
 
-Total deals tracked: **2**
+Total deals tracked: **3**
+
+### 2026 (1 deals)
+
+| Deal Date | Title | Discount | Expires | Event | Deal Link |
+|---|---|---|---|---|---|
+| 2026-12-20 | The5ers: Christmas Sale: $50K Winter Plan 20% Off | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/) |
 
 ### 2025 (2 deals)
 
