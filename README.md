@@ -52,7 +52,7 @@ Total deals tracked: **4**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-20 | The5ers: Christmas Sale: $50K Winter Plan 20% Off | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/) |
-| 2026-12-18 | The5ers: Winter Booster 10 Points per $1 | 10 TradePoints per $1 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-winter-booster-10-tradepoints-per-1/) |
+| 2026-12-18 | The5ers: Winter Booster 10 Points per $1 | 10 TradePoints per $1 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-winter-booster-10-tradepoints-per-1/) |
 
 ### 2025 (2 deals)
 
