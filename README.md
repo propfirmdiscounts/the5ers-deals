@@ -20,7 +20,7 @@ As of December 2026, the verified The5ers discount code is NKY03MTJGM — 5% OFF
 ## Latest The5ers deal: Christmas Sale: $50K Winter Plan 20% Off
 
 - Published: 2026-12-20
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 20% off
 - Event: Christmas
 - Scope: $50K Winter Plan, Christmas Sale, Reward Bundle
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current The5ers deal?**
 
-**Christmas Sale: $50K Winter Plan 20% Off** — published 2026-12-20. Offer ends: Limited time. The offer is 20% off.
+**Christmas Sale: $50K Winter Plan 20% Off** — published 2026-12-20. Offer ends: Ended. The offer is 20% off.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **4**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-20 | The5ers: Christmas Sale: $50K Winter Plan 20% Off | 20% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/) |
+| 2026-12-20 | The5ers: Christmas Sale: $50K Winter Plan 20% Off | 20% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-50k-winter-plan-20-off-christmas-sale/) |
 | 2026-12-18 | The5ers: Winter Booster 10 Points per $1 | 10 TradePoints per $1 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/the5ers/the5ers-winter-booster-10-tradepoints-per-1/) |
 
 ### 2025 (2 deals)
