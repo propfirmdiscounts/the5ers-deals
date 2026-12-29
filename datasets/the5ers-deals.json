@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 14330,
+    "title": "New Year 2027: 20% Off Every Program Route",
+    "offer_type": "coupon",
+    "discount_value": "20%",
+    "scope": [
+      "All Programs, Free $20K Bootcamp, 1 Per User"
+    ],
+    "date_published": "2026-12-29",
+    "date_exp": "2027-01-06 18:59",
+    "event": "New Year's Eve",
+    "last_verified": "2026-12-29",
+    "post_url": "https://propfirmdiscount.com/deals/the5ers/the5ers-new-year-all-programs-discount/",
+    "prop_firm": "The5ers",
+    "prop_firm_slug": "the5ers",
+    "standing_code": "NKY03MTJGM",
+    "standing_discount": "5%",
+    "activation_link": "https://propfirmdiscount.com/go/the5ers",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/the5ers/"
+  },
+  {
     "deal_id": 13959,
     "title": "Christmas Sale: $50K Winter Plan 20% Off",
     "offer_type": "coupon",
